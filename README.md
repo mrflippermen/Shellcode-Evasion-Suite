@@ -23,8 +23,8 @@
 
 [![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Maintenance](https://img.shields.io/badge/Maintained%3F-yes-green.svg)](https://github.com/yourusername/Shellcode-Evasion-Suite/graphs/commit-activity)
-[![Made with Love](https://img.shields.io/badge/Made%20with-❤️-red.svg)](https://github.com/yourusername)
+[![Maintenance](https://img.shields.io/badge/Maintained%3F-yes-green.svg)](https://github.com/mrflippermen/Shellcode-Evasion-Suite/graphs/commit-activity)
+[![Made with Love](https://img.shields.io/badge/Made%20with-❤️-red.svg)](https://github.com/mrflippermen)
 
 > **Professional shellcode encryption and C# loader generation toolkit for Red Team operations.**
 
@@ -68,7 +68,7 @@ This tool is designed to help security professionals test EDR/AV solutions and u
 
 ```bash
 # Clone repository
-git clone https://github.com/yourusername/Shellcode-Evasion-Suite.git
+git clone https://github.com/mrflippermen/Shellcode-Evasion-Suite.git
 cd Shellcode-Evasion-Suite
 
 # Install dependencies
@@ -187,7 +187,7 @@ Esta herramienta ayuda a profesionales de seguridad a probar soluciones EDR/AV y
 ### Instalación
 
 ```bash
-git clone https://github.com/yourusername/Shellcode-Evasion-Suite.git
+git clone https://github.com/mrflippermen/Shellcode-Evasion-Suite.git
 cd Shellcode-Evasion-Suite
 pip install -r requirements.txt
 ```
